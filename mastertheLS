@@ -1,1 +1,1 @@
-ls -mtp | tr -d ','
+ls -mtp | tr -d ' '
