@@ -1,2 +1,2 @@
 #!/bin/bash
-find . -name "*.sh" | sort -nr | cut -d '.' -f2 | cut -d '/' -f2
+find . -name "*.sh" | cut -d "." -f2 | cut -d "/" -f2 | sort -rn
