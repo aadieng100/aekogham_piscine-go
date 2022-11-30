@@ -1,5 +1,6 @@
 #!/bin/bash
-cat interviews/interview-$NUMERO_INTERVIEW
+cd the-final-cl-test/mystery/
+export NUMERO_INTERVIEW=$(head -n 179 streets/Buckingham_Place | tail -n 1 | cut -d '#' -f2)
 echo $NUMERO_INTERVIEW;
-echo "$NUMERO_INTERVIEW";
-echo "$MAIN_SUSPECT";
+cat interviews/interview-$NUMERO_INTERVIEW
+echo $MAIN_SUSPECT;
