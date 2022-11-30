@@ -1,2 +1,2 @@
 #!/bin/bash
-Joe Germuska
+echo "Joe Germuska";
