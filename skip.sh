@@ -1,2 +1,2 @@
 #!/bin/bash
-ls -l | sed -n 2~1p
+ls -l | sed -n 0~2p
