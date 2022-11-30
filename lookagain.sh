@@ -1,2 +1,2 @@
 #!/bin/bash
-find . -name "*sh" | sort -nr | cut -d '/' -f2 | cut -d '.' -f1
+find . -name "*sh" | sort -nr | cut -d '/' -f2 | sed 's/\.//' | sed 's/sh//'
