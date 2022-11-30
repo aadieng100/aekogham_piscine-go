@@ -1,2 +1,2 @@
 #!/bin/bash
-ls -1A | wc -l
+find . | ls -1A | wc -l
