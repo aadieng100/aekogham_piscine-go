@@ -22,5 +22,8 @@ func PrintNumero(n int) {
 }
 
 func PrintNbr(n int) {
+	if n < 0 {
+		z01.PrintRune('-')
+	}
 	PrintNumero(n)
 }
