@@ -2,7 +2,7 @@ package piscine
 
 import "github.com/01-edu/z01"
 
-func PrintNumero (n int) {
+func PrintNumero(n int) {
 	i := '0'
 	if n == 0 {
 		z01.PrintRune('0')
