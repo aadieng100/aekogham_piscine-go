@@ -1,5 +1,9 @@
 package piscine
 
 func StrLen(s string) int {
-	return len(s)
+	nbRunes := 0
+	for i := 0; i < len(s); i++ {
+		nbRunes++
+	}
+	return nbRunes
 }
