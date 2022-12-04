@@ -1,0 +1,42 @@
+func QuadA(x,y int) {
+    if x > 0 && y > 0 {
+        if x == 1 && y == 1 {
+            fmt.Printf("o")
+        } else if x > 1 && y == 1 {
+            for i := 1; i <= x; i++ {
+                if i == 1 || i == x {
+                    fmt.Printf("o")
+                } else {
+                    fmt.Printf("-")
+                }
+            }
+        } else if x == 1 && y > 1 {
+            for i := 1; i <= y; i++ {
+                if i == 1 || i == y {
+                    fmt.Printf("o")
+                } else {
+                    fmt.Printf("|")
+                }
+                fmt.Printf("\n")
+            }
+        } else {
+            for l := 1; l <= x; l++ {
+                for c := 1; c <= y; c++ {
+                    if (l == 1 && c == 1 ) || (l == 1 && c == y) || (l == x && c == 1) || (l == x && c == y) {
+                        fmt.Printf("o")
+                    }
+                    if (l == 1 && c > 1 && c < y) || (l == x && c > 1 && c < y) {
+                        fmt.Printf("-")
+                    }
+                    if (c == 1 && l > 1 && l < x) || (c == y && l > 1 && l < x) {
+                        fmt.Printf("|")
+                    }
+                    if l > 1 && l < x && c > 1 && c < y {
+                        fmt.Printf(" ")
+                    }
+                }
+            }
+        }
+    }
+    fmt.Printf("\n")
+}
