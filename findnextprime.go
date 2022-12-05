@@ -1,7 +1,7 @@
 package piscine
 
 func FindNextPrime(nb int) int {
-	if nb > 0 {
+	if nb > 1 {
 		cptNbPremier := 0
 		i := 1
 		for i <= nb {
@@ -16,8 +16,7 @@ func FindNextPrime(nb int) int {
 			i++
 		}
 		return nb
-	} else if nb == 1 {
-		return 1
+	} else {
+		return 2
 	}
-	return 2
 }
