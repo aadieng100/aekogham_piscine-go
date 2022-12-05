@@ -5,7 +5,7 @@ func RecursiveFactorial(nb int) int {
 		return 1
 	}
 	if nb > 0 && nb <= 65535 {
-		return nb * RecursiveFactorial(nb - 1)
+		return nb * RecursiveFactorial(nb-1)
 	}
 	return 0
 }
