@@ -1,19 +1,15 @@
 package piscine
 
 func FindNextPrime(nb int) int {
-	if nb <= 2 {
-		return 2
-	}
-	cptNbPremier := 0
-	for i := 1; i <= nb; i++ {
-		if nb%i == 0 {
-			cptNbPremier++
+	if nb > 1 {
+		if nb%2 == 0 && nb != 2 {
+			return FindNextPrime(nb + 1)
 		}
-		if cptNbPremier >= 3 {
-			nb++
-			cptNbPremier = 0
-			i = 0
+		for i := 3; i*i <= nb; i = i + 2 {
+			if nb%i == 0 {
+				return FindNextPrime(nb + 1)
+			}
 		}
 	}
-	return nb
+	return 2
 }
