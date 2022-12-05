@@ -1,10 +1,12 @@
 package piscine
 
 func IsPrime(nb int) bool {
-	if nb > 1 && nb <= 1000000087 {
+	if nb > 1 {
 		cptNbPremier := 0
 		for i := 1; i <= nb; i++ {
-			if nb%i == 0 {
+			if cptNbPremier >= 3 {
+				return false
+			} else if nb%i == 0 {
 				cptNbPremier++
 			}
 		}
