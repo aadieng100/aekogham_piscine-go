@@ -23,11 +23,11 @@ func EightQueens() {
 	queen := '5'
 	runes := []rune(s)
 	DrawRaw(queen, 1, runes)
+	DrawRaw(queen, 3, runes)
+	DrawRaw(queen, 5, runes)
 	DrawRaw(queen, 7, runes)
-	DrawRaw(queen, 6, runes)
-	DrawRaw(queen, 0, runes)
 	DrawRaw(queen, 2, runes)
 	DrawRaw(queen, 4, runes)
-	DrawRaw(queen, 5, runes)
-	DrawRaw(queen, 3, runes)
+	DrawRaw(queen, 6, runes)
+	DrawRaw(queen, 0, runes)
 }
