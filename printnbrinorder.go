@@ -14,7 +14,6 @@ func PrintNbrInOrder(n int) {
 	}
 	SortIntegerTable(numbers)
 	for i := 0; i < len(numbers); i++ {
-		z01.PrintRune(rune(numbers[i]))
+		z01.PrintRune(rune(numbers[i]) + 48)
 	}
-	z01.PrintRune('\n')
 }
