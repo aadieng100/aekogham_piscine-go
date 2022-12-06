@@ -2,30 +2,40 @@ package piscine
 
 import "github.com/01-edu/z01"
 
-func DrawRaw(r rune, posR int, runes []rune) {
-	tmp := runes[posR]
-	for i := 0; i < len(runes); i++ {
-		if i == posR {
-			z01.PrintRune(r)
-		} else {
-			if runes[i] == r {
-				z01.PrintRune(tmp)	
-			} else {
-				z01.PrintRune(runes[i])
+func isSafePosition(lastPosition, testedPosition int, queenPosition [8]int) bool {
+	for i := 0; i < lastPosition; i++ {
+		position := queenPosition[i]
+		if position == testedPosition {
+			return false
+		}
+		if position == testedPosition-lastPosition+i {
+			return false
+		}
+		if position == testedPosition+lastPosition-i {
+			return false
+		}
+	}
+	return true
+}
+func solve(indexPosition int, queenPosition [8]int) {
+	if indexPosition == 8 {
+		printSolution(queenPosition)
+	} else {
+		for i := 0; i < 8; i++ {
+			if isSafePosition(indexPosition, i, queenPosition) {
+				queenPosition[indexPosition] = i
+				solve(indexPosition+1, queenPosition)
 			}
 		}
 	}
-	z01.PrintRune('\n')
 }
-
+func printSolution(queenPosition [8]int) {
+	for i := 0; i < 8; i++ {
+		z01.PrintRune(rune(queenPosition[i] + 49))
+	}
+	z01.PrintRune(10)
+}
 func EightQueens() {
-	queen := '4'
-	DrawRaw(queen, 7, []rune("15234786"))
-	DrawRaw(queen, 5, []rune("16234578"))
-	DrawRaw(queen, 3, []rune("17234568"))
-	DrawRaw(queen, 1, []rune("21435678"))
-	DrawRaw(queen, 6, []rune("25134678"))
-	DrawRaw(queen, 4, []rune("26134578"))
-	DrawRaw(queen, 2, []rune("27134568"))
-	DrawRaw(queen, 0, []rune("14235678"))
+	queenPosition := [8]int{0, 0, 0, 0, 0, 0, 0, 0}
+	solve(0, queenPosition)
 }
