@@ -1,7 +1,7 @@
 package piscine
 
 func Index(s string, toFind string) int {
-	if len(toFind) == 0 {
+	if len(toFind) == 0 || toFind[0] == 32 {
 		return 0
 	}
 	if (toFind[0] > 90 && toFind[0] < 97) || toFind[0] < 65 || toFind[0] > 122 {
