@@ -17,6 +17,7 @@ func isSafePosition(lastPosition, testedPosition int, queenPosition [8]int) bool
 	}
 	return true
 }
+
 func solve(indexPosition int, queenPosition [8]int) {
 	if indexPosition == 8 {
 		printSolution(queenPosition)
@@ -29,12 +30,14 @@ func solve(indexPosition int, queenPosition [8]int) {
 		}
 	}
 }
+
 func printSolution(queenPosition [8]int) {
 	for i := 0; i < 8; i++ {
 		z01.PrintRune(rune(queenPosition[i] + 49))
 	}
 	z01.PrintRune(10)
 }
+
 func EightQueens() {
 	queenPosition := [8]int{0, 0, 0, 0, 0, 0, 0, 0}
 	solve(0, queenPosition)
