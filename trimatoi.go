@@ -7,7 +7,7 @@ func myAtoi(s string) int {
 	for i := len(s) - 1; i >= 0; i-- {
 		if s[i] == 45 {
 			verifieSigne++
-			for j := i + 1; j >= 0; j-- {
+			for j := i - 1; j >= 0; j-- {
 				if IsNumeric(string(s[j])) {
 					verifieSigne++
 				}
