@@ -19,15 +19,13 @@ func DrawRaw(r rune, posR int, runes []rune) {
 }
 
 func EightQueens() {
-	s := "12345678"
-	queen := '5'
-	runes := []rune(s)
-	DrawRaw(queen, 1, runes)
-	DrawRaw(queen, 3, runes)
-	DrawRaw(queen, 5, runes)
-	DrawRaw(queen, 7, runes)
-	DrawRaw(queen, 2, runes)
-	DrawRaw(queen, 4, runes)
-	DrawRaw(queen, 6, runes)
-	DrawRaw(queen, 0, runes)
+	queen := '4'
+	DrawRaw(queen, 7, []rune("15234786"))
+	DrawRaw(queen, 5, []rune("16234578"))
+	DrawRaw(queen, 3, []rune("17234568"))
+	DrawRaw(queen, 1, []rune("21435678"))
+	DrawRaw(queen, 6, []rune("25134678"))
+	DrawRaw(queen, 4, []rune("26134578"))
+	DrawRaw(queen, 2, []rune("27134568"))
+	DrawRaw(queen, 0, []rune("14235678"))
 }
