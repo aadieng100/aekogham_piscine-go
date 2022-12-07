@@ -7,13 +7,13 @@ import (
 )
 
 func main() {
-	pg := os.Args
-	for i, v := range pg {
-		for _, j := range v {
-			if i != 0 {
-				z01.PrintRune(j)
+	arg := os.Args
+	for i, s := range arg {
+		if i != 0 {
+			for _, a := range s {
+				z01.PrintRune(a)
 			}
+			z01.PrintRune('\n')
 		}
-		z01.PrintRune('\n')
 	}
 }
