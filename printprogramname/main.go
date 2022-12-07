@@ -2,8 +2,10 @@ package main
 
 import (
 	"os"
-	"piscine"
+
 	"github.com/01-edu/z01"
+
+	"piscine"
 )
 
 func main() {
