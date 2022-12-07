@@ -13,7 +13,7 @@ func main() {
 	for i := len(pg[0]) - 1; i >= 0; i-- {
 		if rune(pg[0][i]) == '/' {
 			nb++
-			if nb == 2 {
+			if nb == 6 {
 				break
 			}
 		} else {
