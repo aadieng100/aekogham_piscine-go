@@ -22,7 +22,9 @@ func main() {
 	}
 
 	for i := len(mStr) - 1; i >= 0; i-- {
-		z01.PrintRune(rune(mStr[i]))
+		if mStr[i] != '.' {
+			z01.PrintRune(rune(mStr[i]))
+		}
 	}
 	z01.PrintRune('\n')
 }
