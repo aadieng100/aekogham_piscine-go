@@ -9,9 +9,14 @@ import (
 func main() {
 	pg := os.Args
 	mStr := ""
+	nb := 0
 	for i := len(pg[0]) - 1; i >= 0; i-- {
 		if rune(pg[0][i]) == '/' {
-			break
+			nb++
+			if nb == 2 {
+				break
+			}
+			mStr += "/"
 		} else {
 			mStr += string(pg[0][i])
 		}
