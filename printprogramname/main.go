@@ -8,7 +8,7 @@ import (
 
 func main() {
 	pg := os.Args
-	mStr := ""
+	/*mStr := ""
 	nb := 0
 	for i := len(pg[0]) - 1; i >= 0; i-- {
 		if rune(pg[0][i]) == '/' {
@@ -19,11 +19,11 @@ func main() {
 		} else {
 			mStr += string(pg[0][i])
 		}
-	}
+	}*/
 
-	for i := len(mStr) - 1; i >= 0; i-- {
-		if mStr[i] != '.' {
-			z01.PrintRune(rune(mStr[i]))
+	for _, valeur := range pg[0] {
+		if valeur != '.' && valeur != '/' {
+			z01.PrintRune(valeur)
 		}
 	}
 	z01.PrintRune('\n')
