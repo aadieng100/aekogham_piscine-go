@@ -2,8 +2,7 @@ package main
 
 import (
 	"os"
-	"piscine"
-	
+
 	"github.com/01-edu/z01"
 )
 
@@ -17,9 +16,9 @@ func main() {
 			s += string(pg[0][i])
 		}
 	}
-	sRev := piscine.StrRev(s)
-	for i := 0; i < len(sRev); i++ {
-		z01.PrintRune(rune(sRev[i]))
+
+	for i := len(s) - 1; i >= 0; i-- {
+		z01.PrintRune(rune(s[i]))
 	}
 	z01.PrintRune('\n')
 }
