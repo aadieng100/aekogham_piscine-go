@@ -8,17 +8,17 @@ import (
 
 func main() {
 	pg := os.Args
-	s := ""
+	mStr := ""
 	for i := len(pg[0]) - 1; i >= 0; i-- {
 		if rune(pg[0][i]) == '/' {
 			break
 		} else {
-			s += string(pg[0][i])
+			mStr += string(pg[0][i])
 		}
 	}
 
-	for i := len(s) - 1; i >= 0; i-- {
-		z01.PrintRune(rune(s[i]))
+	for i := len(mStr) - 1; i >= 0; i-- {
+		z01.PrintRune(rune(mStr[i]))
 	}
 	z01.PrintRune('\n')
 }
