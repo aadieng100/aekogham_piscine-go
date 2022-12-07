@@ -16,7 +16,6 @@ func main() {
 			if nb == 2 {
 				break
 			}
-			mStr += "/"
 		} else {
 			mStr += string(pg[0][i])
 		}
