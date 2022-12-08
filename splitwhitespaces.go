@@ -10,8 +10,10 @@ func SplitWhiteSpaces(s string) []string {
 		} else if string(s[i]) != " " && string(s[i]) != "\t" && string(s[i]) != "\n" {
 			mS += string(s[i])
 		} else {
-			tabS = append(tabS, mS)
-			mS = ""
+			if len(mS) >= 1 {
+				tabS = append(tabS, mS)
+				mS = ""
+			}
 		}
 	}
 	return tabS
