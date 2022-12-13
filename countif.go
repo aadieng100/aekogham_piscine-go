@@ -1,10 +1,11 @@
 package piscine
 
 func CountIf(f func(string) bool, tab []string) int {
-	for i, v := range tab {
+	num := 0
+	for _, v := range tab {
 		if f(v) {
-			return i + 1
+			num++
 		}
 	}
-	return 0
+	return num
 }
